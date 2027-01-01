@@ -1,2 +1,3 @@
 # Personal-Website
-i dont know this 
+is only a personal website, a little place of the internet......
+I'll probably try some curious web technologies in it in the future, they know if weird tests come up, plus I'll also test my video encryption algorithm on it, great if you understand that, go ahead, if not out of here, just go ahead

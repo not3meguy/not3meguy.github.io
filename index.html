@@ -1,0 +1,198 @@
+!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#008080">
+  <title>not3meguy website</title>
+  <style>
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      min-height: 100vh;
+      margin: 0;
+      padding: 32px 16px;
+      color: #111;
+      background: #008080;
+      font-family: Tahoma, Arial, sans-serif;
+      font-size: 14px;
+    }
+
+    .window {
+      width: min(720px, 100%);
+      margin: 0 auto;
+      padding: 4px;
+      background: #c0c0c0;
+      border: 2px solid;
+      border-color: #fff #404040 #404040 #fff;
+      box-shadow: 2px 2px 0 #000;
+    }
+
+    .title-bar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      padding: 6px 8px;
+      color: #fff;
+      background: #000080;
+      font-weight: bold;
+    }
+
+    .title-controls {
+      display: flex;
+      gap: 3px;
+    }
+
+    .title-controls span {
+      display: grid;
+      width: 19px;
+      height: 18px;
+      place-items: center;
+      color: #111;
+      background: #c0c0c0;
+      border: 2px solid;
+      border-color: #fff #404040 #404040 #fff;
+      font-size: 12px;
+      line-height: 1;
+    }
+
+    nav {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+      padding: 12px 10px;
+      border-bottom: 1px solid #808080;
+    }
+
+    nav a,
+    .link-button {
+      display: inline-block;
+      padding: 7px 12px;
+      color: #111;
+      background: #c0c0c0;
+      border: 2px solid;
+      border-color: #fff #404040 #404040 #fff;
+      text-decoration: none;
+    }
+
+    nav a:active,
+    .link-button:active {
+      border-color: #404040 #fff #fff #404040;
+    }
+
+    main {
+      padding: 8px 16px 18px;
+    }
+
+    h1 {
+      margin: 16px 0 6px;
+      font-size: 25px;
+    }
+
+    .subtitle {
+      margin: 0 0 22px;
+      color: #444;
+    }
+
+    .panel {
+      margin-top: 14px;
+      padding: 14px;
+      background: #fff;
+      border: 2px solid;
+      border-color: #404040 #fff #fff #404040;
+    }
+
+    .panel h2 {
+      margin: 0 0 10px;
+      color: #000080;
+      font-size: 17px;
+    }
+
+    .panel p {
+      margin: 0;
+      line-height: 1.6;
+    }
+
+    .link-list {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-top: 12px;
+    }
+
+    .link-button {
+      color: #000080;
+      text-decoration: underline;
+    }
+
+    footer {
+      padding: 10px 16px 6px;
+      color: #444;
+      text-align: center;
+    }
+
+    @media (max-width: 480px) {
+      body {
+        padding: 16px 8px;
+      }
+
+      main {
+        padding-right: 10px;
+        padding-left: 10px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="window">
+    <header class="title-bar">
+      <span>not3meguy website</span>
+      <div class="title-controls" aria-hidden="true">
+        <span>_</span>
+        <span>&#9633;</span>
+        <span>&times;</span>
+      </div>
+    </header>
+
+    <nav aria-label="Main navigation">
+      <a href="#about">About</a>
+      <a href="#social">Social</a>
+      <a href="#links">Links</a>
+    </nav>
+
+    <main>
+      <h1>not3meguy website</h1>
+      <p class="subtitle">Hidden place of the internet.</p>
+
+      <section class="panel" id="about">
+        <h2>About</h2>
+        <p>Hi, I'm not3meguy. A Paraguayan boy who does whatever he wants...</p>
+      </section>
+
+      <section class="panel" id="social">
+        <h2>Social</h2>
+        <p>Find me on GitHub:</p>
+        <div class="link-list">
+          <a class="link-button" href="https://github.com/not3meguy" target="_blank" rel="noopener noreferrer">GitHub</a>
+          <a class="link-button" target="_blank" rel="noopener noreferrer">Email:notmeguy404@waifu.club</a>
+          
+        </div>
+      </section>
+
+      <section class="panel" id="links">
+        <h2>Links</h2>
+        <p>links:</p>
+        <div class="link-list">
+          <a class="link-button" href="https://github.com/not3meguy/Personal-Website" target="_blank" rel="noopener noreferrer">idk source of this or something like</a>
+          <a class="link-button" href="https://renshuu.manabe.es/kanas" target="_blank" rel="noopener noreferrer">STUDY FUCKING JAPANESE, THIS SHIT HEALS YOUR BRAINROT</a>
+        </div>
+      </section>
+    </main>
+
+    <footer>Thanks for stopping by!</footer>
+  </div>
+</body>
+</html>
